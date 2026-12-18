@@ -1,0 +1,4 @@
+plugins/
+local.zsh
+.zcompdump*
+*.zwc
